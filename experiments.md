@@ -1,6 +1,6 @@
 # Experiment Log — Bahrain Real Estate Rental Price Prediction
 
-- **Notebook:** `notebooks/ML_comp.ipynb`
+- **Notebook:** `notebooks/ML_comp_draft.ipynb`
 - **Validation Setup:** 80/20 train-validation split (`random_state=42`)
 - **Evaluation Metric:** Mean Absolute Error (MAE) in BHD
 
